@@ -31,8 +31,6 @@ I write about AI engineering, monorepos and guardrails on the [Hyperion blog](ht
 
 <img src="./assets/quotes.svg" alt="Upwork clients: 'The most sincere and knowledgeable Azure DevOps engineer you can find on Upwork, he is a real gem.' and 'Awesome experience, really fast and honest.'" width="100%">
 
-Open-source reference architectures: [ai-crm-agent](https://github.com/Hyperion-AI-Dev/ai-crm-agent) · [ai-pipeline-system](https://github.com/Hyperion-AI-Dev/ai-pipeline-system) · [ai-tax-system](https://github.com/Hyperion-AI-Dev/ai-tax-system)
-
 ## Daily toolbox
 
 <img src="./assets/toolbox.svg" alt="TypeScript, Python, PHP, React, Next.js, Astro, FastAPI, Laravel, Celery, PostgreSQL, Redis, Supabase, Claude, MCP, LangGraph, CopilotKit, LiveKit, OpenAI, Azure, AWS, Cloudflare, Docker, Kubernetes, OpenTofu, Ansible, GitHub Actions, Azure DevOps, Keycloak, Sentry." width="100%">
